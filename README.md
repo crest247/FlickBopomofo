@@ -40,16 +40,11 @@
 <img src="./resources/function_keys.gif" width="30%" alt="功能鍵示範">
 
 ## 候選字模型
-* 以「資料來源」中的句子為訓練資料，從零開始訓練出小型 GRU 語言模型，權重與本專案一同以 MIT License 釋出。
+* 以「資料來源」中的句子為訓練資料，從零開始訓練出小型 GRU 語言模型，權重與本專案一同以 MIT License 釋出。訓練程式與資料處理流程在 [IMEDataProcess](https://github.com/crest247/IMEDataProcess)。
 * 輸入注音時，語言模型會根據上下文排出候選字與整句建議，整個過程無需網路即可在手機上完成。
 
 ## 資料來源
-* **文字**：教育部《異體字字典》正字表。
-* **注音**：取自全字庫 CNS11643（政府資料開放授權條款第 1 版）。
-* **句子**：取自 Hugging Face 資料集 [yentinglin/twllm-data](https://huggingface.co/datasets/yentinglin/twllm-data)（Apache 2.0）。
-  * 使用 [g2pW](https://github.com/GitYCC/g2pW)（Apache 2.0）產生注音。
-  * 使用 [jieba](https://github.com/fxsjy/jieba)（MIT）進行斷詞。
-  * 濾除一些簡體中文的句子。
+字表與注音取自全字庫 CNS11643（政府資料開放授權條款第 1 版）、Unicode Unihan（Unicode License V3）與小麥注音（MIT）；訓練句子取自 [yentinglin/twllm-data](https://huggingface.co/datasets/yentinglin/twllm-data)（Apache 2.0）。處理流程與詳細來源見 [IMEDataProcess](https://github.com/crest247/IMEDataProcess)。
 
 ## 授權條款
 本專案採用 MIT License 釋出，使用者可自由使用、修改、重製或散佈本專案之程式碼與模型權重，並請於衍生作品中保留授權條款與著作權聲明（[詳全文](https://github.com/crest247/FlickBopomofo/blob/master/LICENSE)）。
